@@ -98,6 +98,8 @@ assegai serve --runtime=openswoole
 
 The OpenSwoole path is currently experimental. Treat it as an opt-in runtime for careful testing, not a required switch for every app.
 
+For Apache or shared hosting, see [Deploy with AssegaiPHP public routing](docs/public-routing.md).
+
 ## Project Layout
 
 - `src/AppModule.php`: the root module for your app
