@@ -3,6 +3,8 @@
 Point your site's document root at the application's `public/` directory.
 Put browser assets in that directory. Keep code, configuration, Composer
 dependencies, secrets and writable state outside it.
+Use AssegaiPHP Core 0.11.5 or a compatible later 0.11 patch for public-file
+routing and byte-range responses.
 
 ## Apache
 
