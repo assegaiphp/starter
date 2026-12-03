@@ -110,7 +110,7 @@ For Apache or shared hosting, see [Deploy with AssegaiPHP public routing](docs/p
 - `config/secure.php.example`: tracked template for local secrets and database credentials
 - `config/secure.php`: ignored local overrides created during setup; it takes precedence over the lower-priority config files when present
 - `assegai.json`: Assegai project settings, scripts, runtime config, and CLI behavior
-- `index.php`: front controller and safe public-asset router for the PHP runtime
+- `public/index.php`: HTTP entry point for the application
 - `bootstrap.php`: runtime-neutral application bootstrap
 
 ## Learn More

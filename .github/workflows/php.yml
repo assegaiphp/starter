@@ -82,7 +82,7 @@ jobs:
 
       - name: Smoke test HTTP entry point
         run: |
-          php -S 127.0.0.1:5000 -t public index.php > /tmp/assegai-starter-server.log 2>&1 &
+          php -S 127.0.0.1:5000 -t public public/index.php > /tmp/assegai-starter-server.log 2>&1 &
           server_pid=$!
           trap 'status=$?; kill "$server_pid" 2>/dev/null || true; if [ "$status" -ne 0 ]; then cat /tmp/assegai-starter-server.log; fi; exit "$status"' EXIT
 
