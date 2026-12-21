@@ -19,13 +19,21 @@ class AppController
   }
 
   /**
-   * The home page.
+   * Show the home page.
    *
    * @return View The home page view.
    */
   #[Get]
+  public function showHomePage(): View
+  {
+    return $this->appService->createHomePageView();
+  }
+
+  /**
+   * @deprecated Use showHomePage(). Scheduled for removal in Starter 0.13.0.
+   */
   public function home(): View
   {
-    return $this->appService->home();
+    return $this->showHomePage();
   }
 }
