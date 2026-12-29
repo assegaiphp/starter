@@ -6,7 +6,7 @@
 
 The official starter application for AssegaiPHP. It provides the maintained project layout, configuration defaults and public-asset routing.
 
-Starter 0.11.1 requires Core `~0.11.1` and intentionally does not ship a `composer.lock`. Creating or installing a project resolves a compatible 0.11.x framework release, beginning with the coordinated 0.11.1 correction, and writes a lock file owned by that application. Core 0.11.0 no longer satisfies this starter's minimum requirement.
+Starter requires Core `~0.11.5` and phpdotenv `^5.8.1`. On the first installation, Composer selects compatible versions and creates `composer.lock` for your application. Commit that file so each installation uses the same versions.
 
 It gives you a working Assegai app with:
 - a root module in `src/AppModule.php`
