@@ -21,12 +21,12 @@ class AppService
   }
 
   /**
-   * The home page.
+   * Create the home page view.
    *
    * @return View The home page view.
    * @throws RenderingException
    */
-  public function home(): View
+  public function createHomePageView(): View
   {
     $name = $this->config->get('name') ?? 'Your app';
 
@@ -40,5 +40,13 @@ class AppService
       'guideLink' => Config::get('contact')['links']['guide_link'],
       'supportLink' => Config::get('contact')['links']['support_link'],
     ]);
+  }
+
+  /**
+   * @deprecated Use createHomePageView(). Scheduled for removal in Starter 0.13.0.
+   */
+  public function home(): View
+  {
+    return $this->createHomePageView();
   }
 }

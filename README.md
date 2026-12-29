@@ -6,7 +6,7 @@
 
 The official starter application for AssegaiPHP. It provides the maintained project layout, configuration defaults and public-asset routing.
 
-Starter 0.11.1 requires Core `~0.11.1` and intentionally does not ship a `composer.lock`. Creating or installing a project resolves a compatible 0.11.x framework release, beginning with the coordinated 0.11.1 correction, and writes a lock file owned by that application. Core 0.11.0 no longer satisfies this starter's minimum requirement.
+Starter requires Core `~0.11.5` and phpdotenv `^5.8.1`. On the first installation, Composer selects compatible versions and creates `composer.lock` for your application. Commit that file so each installation uses the same versions.
 
 It gives you a working Assegai app with:
 - a root module in `src/AppModule.php`
@@ -98,6 +98,8 @@ assegai serve --runtime=openswoole
 
 The OpenSwoole path is currently experimental. Treat it as an opt-in runtime for careful testing, not a required switch for every app.
 
+For Apache or shared hosting, see [Deploy with AssegaiPHP public routing](docs/public-routing.md).
+
 ## Project Layout
 
 - `src/AppModule.php`: the root module for your app
@@ -108,7 +110,7 @@ The OpenSwoole path is currently experimental. Treat it as an opt-in runtime for
 - `config/secure.php.example`: tracked template for local secrets and database credentials
 - `config/secure.php`: ignored local overrides created during setup; it takes precedence over the lower-priority config files when present
 - `assegai.json`: Assegai project settings, scripts, runtime config, and CLI behavior
-- `index.php`: front controller and safe public-asset router for the PHP runtime
+- `public/index.php`: HTTP entry point for the application
 - `bootstrap.php`: runtime-neutral application bootstrap
 
 ## Learn More
